@@ -31,7 +31,7 @@ jobs:
       # Set up Cachix before building so the build below gets captured and pushed
       - name: Cachix
         if: steps.update.outputs.changed == 'true'
-        uses: cachix/cachix-action@v17
+        uses: cachix/cachix-action@v18
         with:
           name: aic8800-nix
           authToken: ${{ secrets.CACHIX_AUTH_TOKEN }}
